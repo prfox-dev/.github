@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="prfox">
+	<title>prfox</title>
+	<rect width="128" height="128" rx="28" fill="#17202c"/>
+	<path d="M26 22 L52 46 L76 46 L102 22 L104 62 L116 74 L64 112 L12 74 L24 62 Z" fill="#f26a1f" stroke="#f26a1f" stroke-width="6" stroke-linejoin="round"/>
+	<path d="M33 34 L47 47 L38 53 Z" fill="#9c3410" opacity="0.55"/>
+	<path d="M95 34 L81 47 L90 53 Z" fill="#9c3410" opacity="0.55"/>
+	<path d="M15 74 Q40 70 52 80 Q60 86 64 96 Q68 86 76 80 Q88 70 113 74 L64 110 Z" fill="#fff3e3" stroke="#fff3e3" stroke-width="3" stroke-linejoin="round"/>
+	<path d="M57 101 Q64 96 71 101 L64 109 Z" fill="#17202c" stroke="#17202c" stroke-width="3" stroke-linejoin="round"/>
+	<path d="M41 66 Q47 61 53 64" fill="none" stroke="#17202c" stroke-width="5" stroke-linecap="round"/>
+	<path d="M87 66 Q81 61 75 64" fill="none" stroke="#17202c" stroke-width="5" stroke-linecap="round"/>
+</svg>

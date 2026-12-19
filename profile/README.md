@@ -4,7 +4,7 @@
 
 <h1 align="center">prfox</h1>
 
-<p align="center">Explains a pull request, or any change in your code, as a story you read step by step.</p>
+<p align="center">Explains code you didn't write, whether a pull request or what your coding agent just changed, as a story you read step by step.</p>
 
 <p align="center">
   <a href="https://prfox.dev">prfox.dev</a> · <a href="mailto:support@prfox.dev">support@prfox.dev</a>

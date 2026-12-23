@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <a href="https://prfox.dev">prfox.dev</a> · <a href="https://prfox.dev/demo/remoc.html">Full example</a> · <a href="https://github.com/prfox-dev/feedback">Bug reports and ideas</a> · <a href="mailto:hey@prfox.dev">hey@prfox.dev</a>
+  <a href="https://prfox.dev">prfox.dev</a> · <a href="https://github.com/prfox-dev/feedback">Bug reports and ideas</a> · <a href="mailto:hey@prfox.dev">hey@prfox.dev</a>
 </p>
